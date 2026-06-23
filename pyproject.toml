@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siemens-plc-simulator"
+version = "0.1.0"
+description = "PyQt-based Siemens S7 PLC simulator and monitor"
+readme = "restored_plc_simulator/README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "PyQt5>=5.15",
+  "python-snap7>=2.0",
+]
+authors = [
+  { name = "JiuChen" }
+]
+keywords = ["siemens", "snap7", "plc", "simulator", "pyqt5"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: Microsoft :: Windows",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+siemens-plc-simulator = "restored_plc_simulator.main:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["restored_plc_simulator*"]
